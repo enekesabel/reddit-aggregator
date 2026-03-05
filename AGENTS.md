@@ -22,7 +22,7 @@ For task procedures, use the repo-local skills.
 - `data/system/following_posts.md`: followed/saved post control list and sync metadata.
 - `data/system/authors/<username>.md`: per-author trust/risk assessment, evidence, and manual notes.
 - `data/system/threads/t3_<post_id>.md`: per-thread authenticity assessment, evidence, and manual notes.
-- `data/system/research/candidates/`: optional persisted candidate pools for staged ad-hoc research runs (only when explicitly requested).
+- `data/system/research/<experiment_id>/`: per-run research workspace (`report.md`, `evidence.md`, `claims.md`, `run_manifest.md`, `artifacts/`, `logs/`).
 
 ## Path Ownership Rules
 

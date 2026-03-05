@@ -7,7 +7,7 @@ description: Run structured, evidence-linked research experiments with repeatabl
 
 ## Overview
 
-Use this skill to run research as a reproducible experiment under `data/system/research/experiments/<experiment_id>/`.
+Use this skill to run research as a reproducible experiment under `data/system/research/<experiment_id>/`.
 
 This skill encodes mechanics (structure, operators, traceability). The agent owns semantic interpretation.
 
@@ -43,7 +43,7 @@ Optional custom root:
 ```bash
 python3 scripts/research_run.py init \
   --experiment-id <experiment_id> \
-  --root data/system/research/experiments
+  --root data/system/research
 ```
 
 Then fill `purpose_scope.md` with the required inputs.

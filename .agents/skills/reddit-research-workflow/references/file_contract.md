@@ -2,7 +2,7 @@
 
 Each experiment lives under:
 
-- `data/system/research/experiments/<experiment_id>/`
+- `data/system/research/<experiment_id>/`
 
 ## Required Files
 

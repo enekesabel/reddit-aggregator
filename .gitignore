@@ -6,3 +6,11 @@ __pycache__/
 # Local runtime/browser automation state
 /.runtime/
 /.playwright-cli/
+
+# Local Python env/test artifacts
+/.venv/
+/venv/
+/.pytest_cache/
+/.mypy_cache/
+/.coverage
+/htmlcov/

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reddit-aggregator"
+version = "0.1.0"
+description = "Deterministic Reddit RSS/JSON aggregation into local markdown artifacts."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+reddit-rss-cli = "reddit_rss_cli.cli:main"
+reddit-browser-cli = "reddit_browser_cli.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["reddit_rss_cli*", "reddit_browser_cli*"]
+
+[tool.pytest.ini_options]
+addopts = "-q --import-mode=importlib"
+testpaths = ["tests"]

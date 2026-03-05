@@ -20,8 +20,22 @@ def _load_script(path: Path):
     return module
 
 
+def _resolve_skill_script(skill_name: str, script_name: str) -> Path:
+    candidates = [
+        REPO_ROOT / ".agents/skills" / skill_name / "scripts" / script_name,
+        REPO_ROOT / ".codex/skills" / skill_name / "scripts" / script_name,
+    ]
+    for candidate in candidates:
+        if candidate.exists():
+            return candidate
+    raise AssertionError(
+        f"Missing wrapper script {skill_name}/{script_name}. "
+        f"Checked: {', '.join(str(p) for p in candidates)}"
+    )
+
+
 def test_fetch_reddit_rss_wrapper_markers(monkeypatch, capsys, tmp_path) -> None:
-    script = REPO_ROOT / ".codex/skills/reddit-rss-monitor/scripts/fetch_reddit_rss.py"
+    script = _resolve_skill_script("reddit-rss-monitor", "fetch_reddit_rss.py")
     mod = _load_script(script)
 
     fake = OperationResult(
@@ -44,7 +58,7 @@ def test_fetch_reddit_rss_wrapper_markers(monkeypatch, capsys, tmp_path) -> None
 
 
 def test_fetch_user_comments_wrapper_markers(monkeypatch, capsys) -> None:
-    script = REPO_ROOT / ".codex/skills/reddit-rss-monitor/scripts/fetch_reddit_user_comments.py"
+    script = _resolve_skill_script("reddit-rss-monitor", "fetch_reddit_user_comments.py")
     mod = _load_script(script)
 
     fake = OperationResult(
@@ -67,7 +81,7 @@ def test_fetch_user_comments_wrapper_markers(monkeypatch, capsys) -> None:
 
 
 def test_store_threads_wrapper_wrote_and_done(monkeypatch, capsys) -> None:
-    script = REPO_ROOT / ".codex/skills/reddit-rss-monitor/scripts/store_reddit_threads.py"
+    script = _resolve_skill_script("reddit-rss-monitor", "store_reddit_threads.py")
     mod = _load_script(script)
 
     fake = OperationResult(

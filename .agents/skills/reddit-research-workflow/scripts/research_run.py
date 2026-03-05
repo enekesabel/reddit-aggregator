@@ -10,7 +10,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Iterable
 
-DEFAULT_ROOT = Path("data/system/research/experiments")
+DEFAULT_ROOT = Path("data/system/research")
 SKILL_ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE_DIR = SKILL_ROOT / "assets" / "templates"
 
