@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit Research Workflow"
+  short_description: "Run repeatable evidence-based research workflows"
+  default_prompt: "Run a scoped, traceable research experiment with evidence-linked outputs."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit Author Risk"
+  short_description: "Score Reddit author trust and bot-likelihood"
+  default_prompt: "Use $reddit-author-risk to assess Reddit authors for bot-likelihood and store evidence in data/system/authors."

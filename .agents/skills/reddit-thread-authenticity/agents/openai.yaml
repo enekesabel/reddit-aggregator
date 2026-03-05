@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit Thread Authenticity"
+  short_description: "Score thread authenticity from raw data"
+  default_prompt: "Use $reddit-thread-authenticity to score Reddit thread authenticity and persist evidence in data/system/threads."

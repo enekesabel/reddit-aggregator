@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit Post Following"
+  short_description: "Track and refresh followed Reddit threads"
+  default_prompt: "Use $reddit-post-following to add this thread to my follow list and sync it."

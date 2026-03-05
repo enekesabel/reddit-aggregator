@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit RSS Monitor"
+  short_description: "Fetch subreddit RSS and write Markdown digests"
+  default_prompt: "Use $reddit-rss-monitor to fetch subreddit RSS feeds and generate a local Markdown digest without committing changes."

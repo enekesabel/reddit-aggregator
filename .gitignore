@@ -1,0 +1,8 @@
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local runtime/browser automation state
+/.runtime/
+/.playwright-cli/

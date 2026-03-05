@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit Inbox"
+  short_description: "Access Reddit chat rooms and thread history"
+  default_prompt: "Use $inbox to list Reddit chat rooms and fetch thread history for a selected room."
